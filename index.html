@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestec | Gestão de Construtoras</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <h1>Gestec</h1>
+        <p>Gestão de Construtoras</p>
+      </div>
+      <nav id="sidebar-nav" class="nav-links"></nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h2 id="page-title">Dashboard</h2>
+          <p id="page-subtitle">Visão geral das obras e indicadores da construtora.</p>
+        </div>
+        <button class="primary-btn">+ Novo registro</button>
+      </header>
+
+      <section id="app-view" class="page-view"></section>
+    </main>
+  </div>
+
+  <template id="metric-card-template">
+    <article class="metric-card">
+      <h3 class="metric-title"></h3>
+      <p class="metric-value"></p>
+      <span class="metric-note"></span>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
