@@ -1,2 +1,2 @@
-# Gestec-
+# Gestec
 Gestão de obras
